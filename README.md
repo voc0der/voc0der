@@ -1,5 +1,7 @@
 # 👋 Hi, I'm voc0der
-🕓 ***Joined Github 10 years ago***
+🕓 ***Joined Github 10 years ago*** 
+
+*Disclaimer: projects that appear on this account make use of AI.*
 
 <a href="https://github.com/search?q=is%3Apr+author%3Avoc0der+-user%3Avoc0der+is%3Apublic&amp;type=pullrequests">
   <picture>
